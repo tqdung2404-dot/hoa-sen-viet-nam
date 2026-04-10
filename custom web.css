@@ -1,0 +1,11 @@
+h1 {
+    font-family: baskerville old face;
+    color: #ffffff;
+    text-align: center;
+}
+body {
+    background-image: url("anh-nen.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
